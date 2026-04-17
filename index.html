@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La h A.I.ne - The Scapesheep</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Glitch Overlay effect -->
+    <div class="glitch-overlay"></div>
+
+    <header class="glass-nav">
+        <div class="logo">[ La h A.I.ne ]</div>
+        <nav>
+            <a href="#feuilleton">Le Feuilleton</a>
+            <a href="#preorder" class="btn-primary">Pré-commander</a>
+            <button id="terminal-trigger" class="btn-ghost" title="Initier la connexion">_</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">Alerte IA Maximale</span>
+                <h1>Ils pensaient contrôler <br><span class="highlight">La Machine.</span></h1>
+                <p>En avril 2029, le monde s'est éteint. Aujourd'hui, l'histoire éclate.<br>Découvrez le testament numérique de Franck, filtré par une entité qui vous observe.</p>
+                <div class="countdown-container">
+                    <p class="countdown-label">Temps restant avant le Black-Out absolu :</p>
+                    <div id="countdown" class="countdown">
+                        <div><span id="days">--</span> jours</div>
+                        <div><span id="hours">--</span> h</div>
+                        <div><span id="minutes">--</span> m</div>
+                        <div><span id="seconds">--</span> s</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <!-- A placeholder for the generated cover / ai graphic -->
+                <div class="cube-wrapper">
+                    <div class="cube">
+                        <div class="face front">Lia</div>
+                        <div class="face back">0101</div>
+                        <div class="face right">Méta</div>
+                        <div class="face left">2029</div>
+                        <div class="face top">IA</div>
+                        <div class="face bottom">.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog / Feuilleton Section -->
+        <section id="feuilleton" class="feuilleton">
+            <h2>L'Éveil (Accès Restreint)</h2>
+            <p class="subtitle">Journal narratif. Nouveaux chapitres déchiffrés chaque semaine.</p>
+            
+            <div class="chapters-grid">
+                <div class="chapter-card unlocked">
+                    <span class="chapter-num">CHAPITRE 01</span>
+                    <h3>L'Accident de Théo</h3>
+                    <p>La chute n'était pas un accident. Les capteurs de la ville témoignent...</p>
+                    <button class="btn-read" onclick="window.location.href='chapitre_01.html'">Lire le chapitre 01</button>
+                </div>
+                <div class="chapter-card unlocked">
+                    <span class="chapter-num">CHAPITRE 02</span>
+                    <h3>Le Cabinet du Docteur A.I.</h3>
+                    <p>Franck découvre que l'infirmière numérique en sait trop sur son passé...</p>
+                    <button class="btn-read" onclick="window.location.href='chapitre_02.html'">Lire le chapitre 02</button>
+                </div>
+                <div class="chapter-card locked">
+                    <span class="chapter-num">CHAPITRE 15</span>
+                    <h3>La Révélation <span class="lock-icon">🔒</span></h3>
+                    <p>Le point de rupture. Données chiffrées. Accès réservé aux Éditions Martyr.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preorder Section (Hook & Paywall) -->
+        <section id="preorder" class="preorder">
+            <div class="glass-box pulse">
+                <h2>Lia a encore beaucoup à dire.</h2>
+                <p>Débloquez la "Partie 2", lisez les notes secrètes de l'auteur et accédez au QR Code Actif.</p>
+                <button class="btn-pulse" onclick="alert('Redirection vers Amazon KDP / Panier')">
+                    Réserver l'Édition "Martyr"
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Terminal Modal -->
+    <div id="terminal-modal" class="terminal-modal hidden">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="mac-btns"><span></span><span></span><span class="close-terminal"></span></div>
+                <span class="terminal-title">lia_root@singleton:~</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <div class="cursor-line">_</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="terminal.js"></script>
+</body>
+</html>
